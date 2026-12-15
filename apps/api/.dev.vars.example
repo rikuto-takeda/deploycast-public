@@ -1,0 +1,14 @@
+# ローカル開発用。.dev.vars にコピーして値を入れる（.dev.vars はコミットしない）
+PUBLIC_URL=http://localhost:8790
+GITHUB_APP_ID=
+# GitHub App の秘密鍵を PKCS#8 に変換したもの：
+#   openssl pkcs8 -topk8 -inform PEM -outform PEM -nocrypt -in app.private-key.pem
+GITHUB_APP_PRIVATE_KEY=
+GITHUB_CLIENT_ID=
+GITHUB_CLIENT_SECRET=
+GITHUB_WEBHOOK_SECRET=
+# 32バイトのランダム値（base64）：openssl rand -base64 32
+ENCRYPTION_KEY=
+# 見せない見積もり（ADR 0011）。DeployCast の負担で、見積もりと対応づけにだけ使う
+OPENAI_API_KEY=
+TYPESAFE_API_KEY=

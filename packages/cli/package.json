@@ -1,0 +1,40 @@
+{
+  "name": "deploycast",
+  "version": "0.1.11",
+  "description": "AI開発、あといくらで終わる？ — Claude Code・Codex・Antigravity の使用量を数値だけ記録して送る CLI",
+  "license": "UNLICENSED",
+  "keywords": [
+    "claude-code",
+    "codex",
+    "antigravity",
+    "ai",
+    "cost",
+    "estimation"
+  ],
+  "type": "module",
+  "bin": {
+    "deploycast": "dist/deploycast.mjs"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "release:sign": "node scripts/sign.mjs",
+    "prepublishOnly": "node scripts/build.mjs && node scripts/sign.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc -p .",
+    "pack:local": "pnpm build && npm pack --pack-destination ../../.local"
+  },
+  "devDependencies": {
+    "@deploycast/shared": "workspace:*",
+    "@types/node": "^24.19.1",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2",
+    "vitest": "4.1.11",
+    "zod": "4.6.5"
+  }
+}

@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /login
+Disallow: /auth/
+Disallow: /admin
+Disallow: /p/
+Disallow: /settings
+Disallow: /repos
+Disallow: /github/
+
+Sitemap: https://deploycast.jp/sitemap.xml

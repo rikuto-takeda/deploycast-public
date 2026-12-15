@@ -1,0 +1,22 @@
+{
+  "name": "@deploycast/api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --port 8790 --local-upstream localhost:8790",
+    "types": "wrangler types",
+    "test": "vitest run",
+    "typecheck": "wrangler types --check && tsc -p ."
+  },
+  "dependencies": {
+    "@deploycast/shared": "workspace:*",
+    "hono": "4.13.13",
+    "zod": "4.6.5"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-pool-workers": "0.22.0",
+    "typescript": "7.0.2",
+    "vitest": "4.1.11",
+    "wrangler": "4.147.0"
+  }
+}
